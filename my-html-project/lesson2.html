@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>lesson2</title>
+</head>
+<body>
+    <header>
+       <div class="container header-inner"> 
+            <nav> 
+                <a href="#aboutme">Обо мне</a>
+                <a href="">Увлечения</a>
+                <a href="">Контакты</a>
+            </nav>
+        </div>
+    </header>
+        <main class="container">
+
+        <!--Welcome-->
+        <section>
+            <h1>Добро пожаловать на сайт!</h1>
+            <p>
+                Я учусь в 11 классе и хожу на дополнительные занятия по английскому и математике.
+                Сейчас моя жизнь кажется немного серой и однообразной, потому что всё время уходит
+                на учёбу и подготовку к экзаменам.
+            </p>
+        </section>
+
+        <!--About me-->
+        <section>
+            <h2 id="aboutme">Обо мне</h2>
+            <div class="card">
+                <img src="assets/img/polnyi-snimok-celoveka-edusego-na-velosipede.jpg" alt="Picture-1">
+                <h3>Я учусь в 11 классе</h3>
+                <p> 
+                    Я учусь в 11 классе и хожу на дополнительные занятия по английскому и математике.
+                    Сейчас моя жизнь кажется немного серой и однообразной, потому что всё время уходит
+                    на учёбу и подготовку к экзаменам.
+                </p>
+                <div class="links">
+                    <a href="mailto:test@example.com">Написать на почту</a>
+                    <a href="https://t.me/username" target="_blank">Телеграм</a>
+                </div>
+            </div>
+        </section>
+          
+
+                
+        </main>
+    <footer>
+        <div class="container">
+            2025 Lesson-two. Все права защищены.
+        </div>
+    </footer>
+</body>
+</html>
+
+<style>
+    body{
+        font-family: Arial, sans-serif;
+        line-height: 1.6;
+        background: #f4f4f4;
+        color: #333;
+        margin: 0;
+        padding: 0;
+    }
+    header{
+        position: sticky;
+        top: 0;
+        background: black;
+    }
+    .header-inner{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 20px;
+        padding: 15px 0px;
+        
+    }
+    nav a{
+        display: inline-block;
+        color: white;
+        padding: 0 10px;
+
+    }
+    .container{
+        width: 1200px;
+        margin: 0 auto;
+    }
+    .card{
+        background: rgb(208, 208, 208);
+        border: 1px solid black;
+        border-radius: 12px;
+        padding: 16px;  
+    }
+    .card img{
+        display: block;
+        width: 100%;
+        height: auto;
+        border-radius: 8px;
+        margin-bottom: 10px;
+    }
+
+    footer{
+        color: white;
+        padding: 20px;
+        font-size: 14px;  
+        background: black;
+        margin-top: 30px;
+        text-align: center;
+    }
+
+</style>
